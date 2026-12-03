@@ -15,8 +15,7 @@ export default defineNuxtConfig({
         '@fullcalendar/vue3/themes/classic',
         '@fullcalendar/vue3/timegrid',
         '@paralleldrive/cuid2',
-        '@vue/devtools-core',
-        '@vue/devtools-kit',
+        '@vue/devtools-core'
       ]
     }
   }
