@@ -9,13 +9,13 @@ export default defineNuxtConfig({
   vite: {
     optimizeDeps: {
       include: [
-        '@fullcalendar/daygrid',
-        '@fullcalendar/interaction',
-        '@fullcalendar/timegrid',
         '@fullcalendar/vue3',
+        '@fullcalendar/vue3/interaction',
+        '@fullcalendar/vue3/list',
+        '@fullcalendar/vue3/themes/classic',
+        '@fullcalendar/vue3/timegrid',
         '@paralleldrive/cuid2',
-        '@vue/devtools-core',
-        '@vue/devtools-kit',
+        '@vue/devtools-core'
       ]
     }
   }

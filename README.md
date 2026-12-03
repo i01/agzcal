@@ -1,4 +1,4 @@
-Simple Calendar website using [FullCalendar](https://fullcalendar.io/), [Nuxt](https://nuxt.com) and GitHub Pages.
+Simple calendar website using [FullCalendar](https://fullcalendar.io/), [Nuxt](https://nuxt.com) and GitHub Pages.
 
 Learn more about GitHub Pages at https://pages.github.com and the official
 documentation https://docs.github.com/en/pages.
@@ -47,11 +47,12 @@ unless you want to contribute back to the upstream project.
 ## Troubleshooting
 
 1. `EBADENGINE` warnings in combination with `gyp` errors: That probably means
-that your `node` version is too old. You can add your installed version to
-[`package.json`](package.json) as an additional dependency (e.g.
-`"node": "^18.19.1"` for Ubuntu 24.04) as well as an older version of @nuxt/cli
-(i.e. `"@nuxt/cli": "<3.29.0"`). However, this might not work in the future.
-You would have to upgrade `node` then.
+that your `node` version is too old. You might have to upgrade `node` in this
+case.
+
+2. If you want to deploy the application under a specific path, add it as
+[baseURL](https://nuxt.com/docs/4.x/api/nuxt-config#baseurl) to
+[`nuxt.config.ts`](nuxt.config.ts) accordingly.
 
 [ci]: https://docs.github.com/en/actions/get-started/continuous-integration
 [Nuxt]: https://nuxtjs.org/
